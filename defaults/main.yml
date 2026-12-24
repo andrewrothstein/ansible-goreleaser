@@ -1,5 +1,5 @@
 ---
-goreleaser_version: v2.20.6
+goreleaser_version: v2.20.7
 goreleaser_mirror: https://github.com/goreleaser/goreleaser/releases/download
 goreleaser_arch_map:
   386: i386
@@ -3347,3 +3347,23 @@ goreleaser_checksums:
     Windows_i386: sha256:de1c3d68c11a5b74c6f4c0dc61d7a6bbb783ae8e04f73efa22f74af5fe1f8549
     # https://github.com/goreleaser/goreleaser/releases/download/v2.20.6/goreleaser_Windows_x86_64.zip
     Windows_x86_64: sha256:1c0a7e20eda1e5c03218fc115b4da21044f1657281b1b459dc36fa2fd5b787b2
+  # https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/checksums.txt
+  v2.20.7:
+    # https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Darwin_arm64.tar.gz
+    Darwin_arm64: sha256:30d38311cc19305a727cba6f2ead250202d9e8842b26ff84d73b4a047e0d62fe
+    # https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Darwin_x86_64.tar.gz
+    Darwin_x86_64: sha256:fa7a72b3d16ecedace04b1dbdf0a339ea75c817eb036b3701e4476a0c67b8942
+    # https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Linux_arm64.tar.gz
+    Linux_arm64: sha256:afd3adc9721a82a754d79bb0f5e9c985dd763e76b08fa055fcca4e3630585672
+    # https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Linux_armv7.tar.gz
+    Linux_armv7: sha256:0d6a9b7448da6828d5c6027eb9925991f62ce98756c05241d8f623cc80cfa8f6
+    # https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Linux_i386.tar.gz
+    Linux_i386: sha256:eeee45e3002151fec180ac194ee9cee8d1d7a97fa1bf98a95cd27b082207dd37
+    # https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Linux_x86_64.tar.gz
+    Linux_x86_64: sha256:64e922d54505a8ac65e01b8d494833092c28310c49f4601a41a9d5bc7cda8553
+    # https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Windows_arm64.zip
+    Windows_arm64: sha256:ea64f5f95f9660d622527622f1e9dbda681513f773c549358d484740ff3003db
+    # https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Windows_i386.zip
+    Windows_i386: sha256:90ee7ef81c44a67cc62abc181a89a0eb6353df28c4f9177d5b90df241fc94f6b
+    # https://github.com/goreleaser/goreleaser/releases/download/v2.20.7/goreleaser_Windows_x86_64.zip
+    Windows_x86_64: sha256:7c8eec455ecc93437efc4ce64c17d5f59a90f290f6b6c9b98cd91c94954d0c92

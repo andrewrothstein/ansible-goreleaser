@@ -51,6 +51,6 @@ dl_ver() {
     dl "$ver" "$lchecksums" Windows x86_64 zip
 }
 
-for v in "${@:-v2.20.6}"; do
+for v in "${@:-v2.20.7}"; do
     dl_ver "$v"
 done
